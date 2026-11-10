@@ -8,6 +8,17 @@ PROJECT_DESCRIPTION. FRAMEWORK_NAME, deployed via DEPLOY_TARGET.
 - Read `AGENT_CONTEXT.md` for coding conventions
 - Read `HANDOFF.md` for current work status
 
+## Related Projects
+
+{Sibling repos, folders, and data this project depends on or that depend on it. One row per edge, both directions, absolute paths.}
+
+| Project | Path | Via | Contract (read first) | You may |
+|---------|------|-----|-----------------------|---------|
+| — | `/home/chris/projects/<sibling>` | `<file \| DB table \| API port \| token>` | `AGENTS.md` | `read` \| `write` |
+
+- `You may` = `read` or `write`. `write` edges must keep the other project's contract stable.
+- Runtime service edges (ports, APIs, systemd) stay out of here — they live in `/home/chris/dependancyMap`.
+
 ## Key Facts
 - **Port**: PROJECT_PORT | **URL**: PROJECT_NAME.cp7.dev
 - **Stack**: FRAMEWORK_NAME
