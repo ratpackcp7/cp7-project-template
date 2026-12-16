@@ -1,3 +1,4 @@
+<!-- agents-md: v1 -->
 # AGENTS.md — PROJECT_NAME
 
 PROJECT_DESCRIPTION. FRAMEWORK_NAME, deployed via DEPLOY_TARGET.
